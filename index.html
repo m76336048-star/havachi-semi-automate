@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>هواچی | پیش‌نمایش آفلاین</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <svg viewBox="0 0 94 78" fill="none" aria-hidden="true">
+          <path
+            d="M40 28a20 20 0 0 1 32 20M55 10V3m18 13 5-5m5 23 8-1m-7 20 6 4M32 15l5 5"
+            stroke="#e29904"
+            stroke-width="5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M30 72H16a13 13 0 0 1 0-26h2a19 19 0 0 1 36 0h3a13 13 0 0 1 0 26H30Z"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linejoin="round"
+          />
+        </svg>
+        هواچی
+      </div>
+      <p>پیش‌نمایش آفلاین</p>
+    </header>
+
+    <main class="city-picker">
+      <h1>هوای کدوم شهر؟</h1>
+      <form id="city-search" class="search-box">
+        <label for="city-query" class="sr-only">نام شهر</label>
+        <svg class="location-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M20 9c0 6-8 13-8 13S4 15 4 9a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="9" r="2.5" />
+        </svg>
+        <input
+          id="city-query"
+          type="text"
+          dir="auto"
+          placeholder="نام شهر"
+          autocomplete="off"
+          spellcheck="false"
+          disabled
+        />
+        <button class="search-submit" type="submit" disabled>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6" />
+          </svg>
+          جستجو
+        </button>
+      </form>
+
+      <p id="search-status" role="status" aria-atomic="true"></p>
+      <div id="search-results"></div>
+      <section id="current" class="reading-panel" aria-labelledby="city-name" hidden>
+        <h2 id="city-name" tabindex="-1"></h2>
+        <div id="current-reading"></div>
+        <button id="clear-city" class="secondary-button" type="button">پاک کردن</button>
+      </section>
+      <div id="suggestions" class="suggestions">
+        <span>پیشنهادها</span>
+        <button type="button" data-query="تهران" disabled>تهران</button>
+        <span>و</span>
+        <button type="button" data-query="شیراز" disabled>شیراز</button>
+      </div>
+      <noscript>برای دیدن پیش‌نمایش آفلاین، جاوااسکریپت را فعال کنید.</noscript>
+    </main>
+
+    <footer><span>داده‌های نمونه</span></footer>
+  </body>
+</html>

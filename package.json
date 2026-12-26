@@ -1,0 +1,37 @@
+{
+  "name": "havachi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.15.1"
+  },
+  "packageManager": "npm@11.21.3",
+  "scripts": {
+    "dev": "npm run build:preview && node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "build:preview": "node scripts/build.mjs --preview",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "node --test tests/unit/*.test.ts",
+    "test:integration": "node --test tests/integration/*.test.ts",
+    "test:e2e": "npm run build:preview && playwright test",
+    "scan:secrets": "secretlint --maskSecrets \"**/*\"",
+    "scan:static": "eslint --config security.config.mjs . --max-warnings 0",
+    "scan:deps": "npm audit"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@fontsource-variable/vazirmatn": "5.3.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-security": "4.2.1",
+    "prettier": "3.10.3",
+    "secretlint": "15.1.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-preview
+test-results
+playwright-report
+.cache
+.codex
+.vscode
+AGENTS.md
+CODEX-START.md
+docs
+package-lock.json
